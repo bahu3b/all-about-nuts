@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { MapPin, Phone, ArrowRight } from "lucide-react";
-import storeImg from "@/assets/store.png";
+import storeImg from "@assets/Test_SS_06_1783928001071.png";
 
 export function StoreLocator() {
   return (
