@@ -7,9 +7,7 @@ import fruitsImg from "../../assets/cat-fruits.png";
 import nutsImg from "../../assets/cat-nuts.png";
 import giftingImg from "../../assets/cat-gifting.png";
 import comboImg from "../../assets/cat-combo.png";
-
-const UNSPLASH = (id: string) =>
-  `https://images.unsplash.com/${id}?auto=format&fit=crop&w=480&h=360&q=80`;
+import heroImg from "../../assets/hero.png";
 
 const products = [
   {
@@ -18,7 +16,6 @@ const products = [
     name: "Premium Cashews (Kaju)",
     tagline: "Handpicked from coastal Karnataka farms.",
     img: cashewsImg,
-    local: true,
   },
   {
     category: "NUTS AND SEEDS",
@@ -26,7 +23,6 @@ const products = [
     name: "California Almonds (Badam)",
     tagline: "Sorted and quality-cleared in Tilakwadi.",
     img: almondsImg,
-    local: true,
   },
   {
     category: "NUTS AND SEEDS",
@@ -34,47 +30,41 @@ const products = [
     name: "Roasted Pistachios",
     tagline: "Perfectly salted for a delightful crunch.",
     img: pistachiosImg,
-    local: true,
   },
   {
     category: "NUTS AND SEEDS",
     badge: "BEST SELLER",
     name: "Kashmiri Walnut Kernels",
     tagline: "Sourced from organic high-altitude orchards.",
-    img: UNSPLASH("photo-1563412885-139e4d4e5d6e"),
-    local: false,
+    img: nutsImg,
   },
   {
     category: "DRY FRUITS",
     badge: "PREMIUM IMPORT",
     name: "Royal Afghan Fig Crowns",
     tagline: "Sun-dried on traditional Afghan stone beds.",
-    img: UNSPLASH("photo-1601379329542-31c59347e2b4"),
-    local: false,
+    img: fruitsImg,
   },
   {
     category: "DRY FRUITS",
     badge: "SOFT & MOIST",
     name: "Medjool Dates (Khajur)",
     tagline: "Sourced from elite palm farms.",
-    img: UNSPLASH("photo-1559181567-c3190ca9d5b4"),
-    local: false,
+    img: heroImg,
   },
   {
     category: "DRY FRUITS",
     badge: "UNSULFURED",
     name: "Sun-Dried Jardalu Apricots",
     tagline: "High-altitude cold orchards of Northern India.",
-    img: UNSPLASH("photo-1595475884562-073c30d45670"),
-    local: false,
+    img: fruitsImg,
   },
   {
     category: "DRY FRUITS",
     badge: "LOCALLY SOURCED",
     name: "Plump Seedless Black Raisins",
     tagline: "Handpicked from select vineyards nearby.",
-    img: UNSPLASH("photo-1615485925600-97237c4fc1ec"),
-    local: false,
+    img: heroImg,
   },
   {
     category: "GIFTING",
@@ -82,7 +72,6 @@ const products = [
     name: "Signature Royal Gift Chest",
     tagline: "Bespoke hand-crafted boxes, assembled here.",
     img: giftingImg,
-    local: true,
   },
   {
     category: "COMBO PACKS",
@@ -90,7 +79,6 @@ const products = [
     name: "Premium Dry Fruit & Seed Mix",
     tagline: "Mixed daily at our Mangalwar Peth store.",
     img: comboImg,
-    local: true,
   },
   {
     category: "COMBO PACKS",
@@ -98,7 +86,6 @@ const products = [
     name: "Belgavi Special Festive Platter",
     tagline: "Hand-sorted and curated local celebration mix.",
     img: nutsImg,
-    local: true,
   },
 ];
 
