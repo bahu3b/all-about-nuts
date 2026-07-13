@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "wY8XD01D4mBysyAPTjEFP"
+uri = "file://artifacts/all-about-nuts/src/assets/hero.png"
+type = "image"
+title = "Hero image of nuts"
+
+[[generated]]
+id = "Eob6x1fAThvATMc46N5Gg"
+uri = "file://artifacts/all-about-nuts/src/assets/cat-nuts.png"
+type = "image"
+title = "Nuts and seeds on wood"
+
+[[generated]]
+id = "O0VgDFnEdrkgdr1B53GTc"
+uri = "file://artifacts/all-about-nuts/src/assets/cat-fruits.png"
+type = "image"
+title = "Dry fruits in terracotta bowl"
+
+[[generated]]
+id = "IRQriH3Fpy2th0x6Lvhal"
+uri = "file://artifacts/all-about-nuts/src/assets/cat-gifting.png"
+type = "image"
+title = "Premium nuts gift box"
+
+[[generated]]
+id = "abY0ZQbT1zKb9BEEHXiVe"
+uri = "file://artifacts/all-about-nuts/src/assets/cat-combo.png"
+type = "image"
+title = "Nuts and dry fruits combo"
+
+[[generated]]
+id = "3Ga3lrxKcuuXle_pwbKC5"
+uri = "file://artifacts/all-about-nuts/src/assets/provenance.png"
+type = "image"
+title = "Indian dry fruits store front"
+
+[[generated]]
+id = "9gqE5urOzwWUWVSFBD_JE"
+uri = "file://artifacts/all-about-nuts/src/assets/store.png"
+type = "image"
+title = "Indian dry fruits store interior"

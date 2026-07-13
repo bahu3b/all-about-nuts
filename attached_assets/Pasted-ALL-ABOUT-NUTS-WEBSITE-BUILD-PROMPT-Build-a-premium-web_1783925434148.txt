@@ -1,0 +1,58 @@
+ALL ABOUT NUTS - WEBSITE BUILD PROMPT
+
+Build a premium website for "All About Nuts," a Belgavi-based dry fruit and nuts store. This is a brand and catalog website, not a full e-commerce checkout platform. It showcases the product range and drives people to call or visit the store. The design should feel premium, warm, and editorial - like a quiet, confident artisanal food brand, not a typical cluttered Indian dry-fruits ecommerce site.
+
+Avoid: rainbow pastel product cards, coupon-code discount banners, keyword-stuffed SEO text blocks, cluttered badge walls, floating icon rails.
+
+CONTACT INFO
+Phone: 9547927111 (make this a clickable call link everywhere it appears)
+Store location: Mangalwar Peth, Tilakwadi, Belgavi, Karnataka
+
+COLOR PALETTE
+Use only these colors across the whole site. Never more than two saturated colors visible at once.
+Background (main): warm ivory, hex F7F1E6
+Primary color: deep forest olive, hex 2F3B2A - use for header, footer, hero backdrop, primary buttons
+Secondary color: burnt terracotta, hex B85C38 - use for call-to-action buttons and hover states
+Accent color: muted gold, hex D9A441 - use sparingly, only for a thin trust ticker strip or small badges
+Text color: charcoal, hex 22201C - never pure black
+Card background: off-white, hex FFFDF8 - use the same background for every product and category card, never different colors per card
+
+TYPOGRAPHY
+Headings: use the Google Font "Fraunces," a serif font with character, for all big headlines and section titles.
+Body and buttons and navigation: use the Google Font "Inter" or "General Sans," a clean modern sans-serif.
+Do not use a bold all-caps condensed sans font for headlines. Keep all-caps text limited to the small trust ticker strip only.
+
+TONE OF VOICE
+Warm, confident, a little wry, never shouty or discount-urgent. Emphasize provenance and place, for example "sourced from farms around Belgavi" rather than generic scale claims. No MRP strikethrough pricing psychology in the hero. No raw SEO keyword blocks anywhere visible to users.
+
+HOMEPAGE SECTIONS, IN THIS ORDER
+
+1. Header: logo on the left, three nav links centered (Nuts and Seeds, Dry Fruits, About), search icon and phone/call icon on the right. Sticky on scroll. Background is either olive or ivory, not both busy together.
+
+2. Hero: full-width warm photography of nuts and dry fruits in terracotta bowls with natural lighting. One large serif headline, one short supporting line, one clear button such as "Explore the Range" or "Call to Order."
+
+3. Trust ticker: a thin horizontal strip with olive background and gold text, small caps, scrolling or static, with short trust phrases like "Trusted in Belgavi, 100% Natural, Sourced from Local Farms, No Preservatives."
+
+4. Shop by category: a grid of four full-bleed photo cards for Nuts and Seeds, Dry Fruits, Gifting, and Combo Packs. Same photography style and lighting across all four cards. A small arrow icon appears only on hover, not always visible.
+
+5. Craft and provenance banner: one full-width cinematic photo of a farm, orchard, or the store front in Belgavi, with a short headline like "Crafted with care, rooted in Belgavi" and a link to an About or Our Story section.
+
+6. Featured products: a simple showcase grid of popular items and combo packs, all photographed on the same neutral off-white background. This is a catalog display, not a shopping cart or checkout system.
+
+7. Trust and nutrition icons: four to six simple line icons with short labels such as "Source of Protein," "Dietary Fibre," "Zero Cholesterol," "No Preservatives," "Sourced Locally," "Freshly Packed."
+
+8. Brand story and testimonials: a short paragraph about the brand's story, plus two or three simple, real-feeling customer testimonial cards.
+
+9. Store locator: heading "Available at Mangalwar Peth, Tilakwadi, Belgavi, Karnataka," with a clickable phone number 9547927111, a "Get Directions" or "Locate Store" button, and a map or store photo.
+
+10. Footer: simple columns for Shop links, Company links, Contact info (phone and address), and Legal links. Include the phone number and address again here. Small certification badges are fine but keep them minimal.
+
+TECHNICAL NOTES
+Make the site fully responsive, starting mobile-first, then tablet, then desktop.
+Use simple, clean, reusable components for things like product cards, category cards, section headings, and buttons.
+Keep animations subtle: gentle fade-ins on scroll and a slight hover lift on cards. Nothing flashy.
+Load the Fraunces and Inter fonts from Google Fonts.
+Keep the color values, font choices, and spacing consistent and centralized rather than repeated inline everywhere.
+This is a catalog and brand website, not a payment or checkout system. A cart or account icon is not required. A phone call button is the primary conversion action.
+
+Please build the homepage first as a single clean page before extending to any additional pages.

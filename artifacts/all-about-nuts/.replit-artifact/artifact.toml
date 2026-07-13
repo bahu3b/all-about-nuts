@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "All About Nuts"
+version = "1.0.0"
+id = "artifacts/all-about-nuts"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23169
+
+[services.development]
+run = "pnpm --filter @workspace/all-about-nuts run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/all-about-nuts", "run", "build" ]
+publicDir = "artifacts/all-about-nuts/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23169"
+BASE_PATH = "/"
