@@ -51,7 +51,7 @@ export function Footer() {
         </div>
 
         <div className="pt-8 border-t border-primary-foreground/20 flex flex-col md:flex-row justify-between items-center text-xs text-primary-foreground/60">
-          <p>© 2026 All About Nuts. All rights reserved.</p>
+          <p>© 2026 All About Nuts. All rights reserved. Created by BusyBee</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
