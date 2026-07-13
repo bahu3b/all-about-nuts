@@ -1,12 +1,42 @@
 import { motion } from "framer-motion";
+import cashewsImg from "../../assets/product-cashews.png";
+import almondsImg from "../../assets/product-almonds.png";
+import pistachiosImg from "../../assets/product-pistachios.png";
+import raisinsImg from "../../assets/cat-fruits.png";
+import datesImg from "../../assets/cat-fruits.png";
+import walnutsImg from "../../assets/cat-nuts.png";
 
 const products = [
-  { name: "Premium Cashews (Kaju)", desc: "Large, buttery, and naturally sweet." },
-  { name: "California Almonds (Badam)", desc: "Crunchy and packed with essential nutrients." },
-  { name: "Roasted Pistachios", desc: "Perfectly salted for a delightful crunch." },
-  { name: "Afghan Raisins", desc: "Plump, naturally sweet, and sun-dried." },
-  { name: "Medjool Dates (Khajur)", desc: "Soft, caramel-like texture and rich flavor." },
-  { name: "Kashmiri Walnuts", desc: "Earthy, rich, and full of healthy fats." },
+  {
+    name: "Premium Cashews (Kaju)",
+    desc: "Large, buttery, and naturally sweet.",
+    img: cashewsImg,
+  },
+  {
+    name: "California Almonds (Badam)",
+    desc: "Crunchy and packed with essential nutrients.",
+    img: almondsImg,
+  },
+  {
+    name: "Roasted Pistachios",
+    desc: "Perfectly salted for a delightful crunch.",
+    img: pistachiosImg,
+  },
+  {
+    name: "Afghan Raisins",
+    desc: "Plump, naturally sweet, and sun-dried.",
+    img: raisinsImg,
+  },
+  {
+    name: "Medjool Dates (Khajur)",
+    desc: "Soft, caramel-like texture and rich flavor.",
+    img: datesImg,
+  },
+  {
+    name: "Kashmiri Walnuts",
+    desc: "Earthy, rich, and full of healthy fats.",
+    img: walnutsImg,
+  },
 ];
 
 export function FeaturedProducts() {
@@ -32,14 +62,23 @@ export function FeaturedProducts() {
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
             >
-              <div className="bg-card p-8 rounded-xl h-full flex flex-col items-center justify-center text-center shadow-sm border border-border/50 hover:shadow-md hover:-translate-y-1 transition-all duration-300 cursor-default">
-                <div className="w-16 h-16 rounded-full bg-primary/5 flex items-center justify-center mb-6">
-                  <span className="font-serif text-2xl text-primary">{prod.name.charAt(0)}</span>
+              <div
+                data-testid={`card-product-${i}`}
+                className="bg-card rounded-xl h-full flex flex-col shadow-sm border border-border/50 hover:shadow-md hover:-translate-y-1 transition-all duration-300 cursor-default overflow-hidden"
+              >
+                <div className="aspect-[4/3] w-full overflow-hidden">
+                  <img
+                    src={prod.img}
+                    alt={prod.name}
+                    className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                  />
                 </div>
-                <h3 className="font-serif text-xl text-foreground mb-3">{prod.name}</h3>
-                <p className="text-muted-foreground text-sm font-light leading-relaxed">
-                  {prod.desc}
-                </p>
+                <div className="p-6 flex flex-col items-center text-center flex-grow">
+                  <h3 className="font-serif text-xl text-foreground mb-2">{prod.name}</h3>
+                  <p className="text-muted-foreground text-sm font-light leading-relaxed">
+                    {prod.desc}
+                  </p>
+                </div>
               </div>
             </motion.div>
           ))}

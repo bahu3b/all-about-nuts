@@ -42,3 +42,21 @@ id = "9gqE5urOzwWUWVSFBD_JE"
 uri = "file://artifacts/all-about-nuts/src/assets/store.png"
 type = "image"
 title = "Indian dry fruits store interior"
+
+[[generated]]
+id = "qj-f20JZQdrqNNudaLICW"
+uri = "file://artifacts/all-about-nuts/src/assets/product-cashews.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "dI4RMZsRU3RqQC2E0U_rw"
+uri = "file://artifacts/all-about-nuts/src/assets/product-pistachios.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "-0qLFp6mq538YTcO3Ki8b"
+uri = "file://artifacts/all-about-nuts/src/assets/product-almonds.png"
+type = "image"
+title = "generated_image"
