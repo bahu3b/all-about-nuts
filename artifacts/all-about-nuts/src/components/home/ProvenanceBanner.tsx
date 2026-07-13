@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import provenanceImg from "@/assets/provenance.png";
+import provenanceImg from "@/assets/cat-fruits.png";
 
 export function ProvenanceBanner() {
   return (
