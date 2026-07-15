@@ -1,0 +1,175 @@
+# Cloudflare Compatibility Refactor (Do NOT Change Website Design)
+
+You are an expert Cloudflare Pages, Cloudflare Workers, Vite, React, and deployment engineer.
+
+Your task is to modify this project ONLY so that it can be deployed successfully to Cloudflare.
+
+## CRITICAL RULES
+
+DO NOT redesign anything.
+
+DO NOT change:
+
+* UI
+* Layout
+* Colors
+* Typography
+* Components
+* Animations
+* Images
+* Icons
+* Content
+* Navigation
+* SEO
+* Responsiveness
+* Business logic
+
+The website must look and behave exactly the same after your modifications.
+
+Only modify the project structure, configuration files, build process, routing, and deployment settings required for Cloudflare compatibility.
+
+---
+
+## Step 1
+
+Analyze the complete project and identify why it cannot deploy successfully on Cloudflare.
+
+Look for problems involving:
+
+* build process
+* output directory
+* routing
+* Vite configuration
+* React configuration
+* Node compatibility
+* server-side rendering
+* static export
+* unsupported packages
+* unsupported APIs
+* Cloudflare Workers compatibility
+* Cloudflare Pages compatibility
+* environment variables
+* package.json scripts
+* dependency conflicts
+
+---
+
+## Step 2
+
+Choose the best deployment target.
+
+If this is a static React/Vite website,
+
+convert it into a Cloudflare Pages compatible project.
+
+If the project requires server rendering,
+
+convert it into a Cloudflare Workers compatible project.
+
+Use whichever option requires the fewest code changes while preserving all functionality.
+
+---
+
+## Step 3
+
+Modify only the deployment-related files as needed.
+
+Examples include (only if necessary):
+
+* package.json
+* vite.config.*
+* wrangler.jsonc or wrangler.toml
+* _routes.json
+* _headers
+* _redirects
+* tsconfig
+* build scripts
+* adapter configuration
+* Cloudflare configuration
+
+Do not make unnecessary changes.
+
+---
+
+## Step 4
+
+Fix all routing issues.
+
+Ensure:
+
+* refresh on any page works
+* deep links work
+* SPA routing works
+* no 404 errors
+* no blank page after deployment
+
+---
+
+## Step 5
+
+Ensure the build finishes without errors.
+
+Verify that:
+
+* npm install works
+* npm run build works
+* production build succeeds
+* Cloudflare deployment succeeds
+
+---
+
+## Step 6
+
+If any dependency is incompatible with Cloudflare,
+
+replace it with the closest compatible alternative WITHOUT changing website behavior.
+
+---
+
+## Step 7
+
+Remove unnecessary deployment files from other platforms only if they conflict with Cloudflare.
+
+Examples include:
+
+* Vercel configuration
+* Netlify configuration
+* Railway configuration
+
+Only remove them if they create conflicts.
+
+---
+
+## Step 8
+
+When finished, provide a deployment report containing:
+
+1. Files modified
+2. Files added
+3. Files removed
+4. Reason for every change
+5. Build command
+6. Output directory
+7. Cloudflare deployment type
+   (Pages or Workers)
+8. Any remaining manual steps
+
+---
+
+## Step 9
+
+Before making changes,
+
+create a backup commit or snapshot so the current project can be restored if needed.
+
+---
+
+## Final Requirement
+
+Do NOT stop after identifying the issue.
+
+Actually modify the project until it is Cloudflare-ready.
+
+Keep the website visually identical.
+
+Only change what is required for successful Cloudflare deployment.
